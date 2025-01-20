@@ -1,0 +1,3 @@
+- [initial meeting agenda](https://docs.google.com/presentation/d/1ydB8f3bcY5sblRe5JIrR3JHGyyCscQzb28HlA_cgtYs/edit?usp=sharing)
+- [initial meeting notes](https://docs.google.com/document/d/14CJOG6ImEAWS66SdhyTNdVxBWgqs4eER/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+- [recording of the meeting](https://drive.google.com/file/d/1clTsnMsxT2VFJK7xMy55mPVb4bb4QmcX/view?usp=sharing)

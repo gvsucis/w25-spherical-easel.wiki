@@ -1,1 +1,1 @@
-Welcome to the w25-spherical-easel wiki!
+Welcome to the w25-webapp-spherical wiki!

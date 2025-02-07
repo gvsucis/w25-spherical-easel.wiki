@@ -1,3 +1,7 @@
+# project kickoff
+ - [Wednesday, January 15](https://docs.google.com/document/d/14CJOG6ImEAWS66SdhyTNdVxBWgqs4eER/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+ - [Wednesday, January 22](https://docs.google.com/document/d/11Rb4brLxHoIxqqfDHDXzBf9rNKYNCyJT/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+
 # Sprint 1
- - [Wednesday, January 29](TODO)
- - [Wednesday, February 5](TODO)
+ - [Wednesday, January 29](https://docs.google.com/document/d/1H6XDxoi18lhBeV3S18wjT9H8Gt6pZAXp/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+ - [Wednesday, February 5](https://docs.google.com/document/d/1sGXbo5Y2f10WiskCGD20uQO_f4ylmQAM/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)

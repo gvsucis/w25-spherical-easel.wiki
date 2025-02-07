@@ -1,4 +1,4 @@
-# project kickoff
+# Project Kickoff
  - [Wednesday, January 15](https://docs.google.com/document/d/14CJOG6ImEAWS66SdhyTNdVxBWgqs4eER/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
  - [Wednesday, January 22](https://docs.google.com/document/d/11Rb4brLxHoIxqqfDHDXzBf9rNKYNCyJT/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
 

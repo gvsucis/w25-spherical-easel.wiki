@@ -15,9 +15,7 @@ Stephen feels like the team has grown at an increasing rate but they still have 
 # Problems Encountered
 For Ronan and Stephen, the primary technical challenge has been learning the existing code. As is the case with any large project with years of history, there are parts of the code that are not well documented and take time to study and understand. Through a combination of in-depth analysis, discussions with our sponsors who actually wrote the code to begin with, and some research through the regular channels, his understanding has progressed slowly but surely.
 
-Stephen and Connor also faced challenges initially finding a medium and a procedure to pair program the front end. They met for roughly 5 hours and they were able to  to configure Github Codespaces, setup a live pair programming extension to VSCode, and successfully commit changes to the front-end together. 
-
-The team has not been able to source a Burndown Chart from their JIRA. They are currently working through this challenge. 
+Stephen and Connor also faced challenges initially finding a medium and a procedure to pair program the front end. They met for roughly 5 hours and they were able to  to configure Github Codespaces, setup a live pair programming extension to VSCode, and successfully commit changes to the front-end together.
 
 # Projected Progress
 Ronan has found the balance between other classes and this project to be difficult but doable, and expects to be able to allocate more time in the following sprints as his commitment to assisting a family member recovering from surgery lessens as their recovery progresses. He is confident that our overall pace will increase as everyone involved becomes more experienced with the languages, frameworks, and tools we are using, and expects to deliver the primary goals in a well-implemented and polished state with time enough left for at least some of the stretch goals.
@@ -25,7 +23,9 @@ Ronan has found the balance between other classes and this project to be difficu
 Stephen has not found a balance between other classes and this project. The majority of his time has gone into this project and he will need to rely on the leadership of his team members to remedy this distribution of work. He fears if he is not personally planning or communicating certain items will be off track for there group. He plans on more pair programming sessions with the entire team and maintaining his responsibilities to keep the project on-track.
 
 # Update of Burndown Chart
+![image](https://github.com/user-attachments/assets/082b408f-5f47-4d87-8283-2461ecffe6be)
 
+Our burndown chart is a bit jumpy; we added a lot of issues during the sprint as things popped up, and some non-technical issues resulted in less work being achieved than we hoped. We will also try to split tickets into smaller sizes to make the work more manageable and give us a better idea of how far along we actually are on our larger-scale goals.
 
 # Teamwork Reflection
 Ronan believes the communication has had its struggles but is back on track and set up for future success. Despite our all having busy schedules, we've managed to stay on top of our work and do our parts. We're hoping to have a team building meeting in the near future that should further strengthen our communication and cohesion.

@@ -36,6 +36,6 @@ Stephen believes that the team is capable of greatness despite how the team did 
 
 Stephen and Connor were able to  to configure Github Codespaces, setup a live pair programming extension to VSCode, and successfully commit changes to the front-end together. 
 
-Additionally, Stephen was able to manage the JIRA sprint, the team google calendar, set up meetings with sponsors, compose weekly meeting notes.
+Additionally, Stephen was able to manage the JIRA sprint, the team google calendar, set up meetings with sponsors, and compose weekly meeting notes.
 
 Ronan finished designing the changes to the database and has made progress on determining what changes to make to the back-end code. He also set up the github to enforce our branching and review processes. As a team we think we are progressing nicely and will have no problem reaching our goals.

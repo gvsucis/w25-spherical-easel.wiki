@@ -7,10 +7,14 @@ For Ronan, the goal of this sprint was to plan the necessary changes to the data
 
 For Stephen, the goal of this sprint was to keep the team on track with proper planning and communication, manage group meetings & the synthesis of  meeting notes, co-development front-end features and learn how to best work with his team. 
 
+For Connor, the goal of this sprint was to study the current code, learn about the Vuetify Treeview component, and co-develop front-end features with Stephen to change the current flat file structure to a hierarchical file system.
+
 # Progress Reflection
 Ronan feels that the team has done a good job of starting on the project. Some of the goals we had for this sprint may not be fully realized, but those goals were intentionally very ambitious and the work we did do and the lessons we've learned should set us up nicely for the remaining sprints. We've learned some lessons about how to better communicate with each other, and we continue to learn more about the existing code we are working with as well as the languages and frameworks being used.
 
 Stephen feels like the team has grown at an increasing rate but they still have room for growth. A few of the hurdles that the team tripped over throughout sprint 1 gave us wisdom on how to sprint moving forward. Initially our communication was poor and our knowledge of the project was low. Those have both improved significantly. The work distribution needs to be more equitable. Stephen feels the team needs to have transparent discussions about our individual capacity to contribute, on a daily basis and a corresponding commitment, to ensure work is distributed in a homogenous manner. He feels it is important that we are all passionate about supporting each other, and consistently driving the progression forward. He hopes that the group becomes more proactive and less reactive. He does not think the goals were overly ambitious for sprint 1, rather that the infrastructure necessary to achieve all goals of the sprint (good communication & teamwork, proactive planning, development environment setups) was not consistently there to support those goals. Stephen feels sprint 1 was a success and all major objectives were accomplished. 
+
+Connor feels like the team has worked out a lot of unforeseen issues before starting on the project. Some of these issues involved communication and knowledge of the language and frameworks used in the existing codebase. After figuring out these things out Connor believes that the team will excel in future sprints. Overall, Connor believes that sprint 1 went well as we accomplished more and more of our objectives.
 
 # Problems Encountered
 For Ronan and Stephen, the primary technical challenge has been learning the existing code. As is the case with any large project with years of history, there are parts of the code that are not well documented and take time to study and understand. Through a combination of in-depth analysis, discussions with our sponsors who actually wrote the code to begin with, and some research through the regular channels, his understanding has progressed slowly but surely.
@@ -22,6 +26,8 @@ Ronan has found the balance between other classes and this project to be difficu
 
 Stephen has not found a balance between other classes and this project. The majority of his time has gone into this project and he will need to rely on the leadership of his team members to remedy this distribution of work. He fears if he is not personally planning or communicating certain items will be off track for there group. He plans on more pair programming sessions with the entire team and maintaining his responsibilities to keep the project on-track.
 
+Connor is still trying to work out the balance of other classes and this project. Currently, Connor is working with three other groups this semester for his other classes and is trying to find balance for group work time for each while being able to effectively communicate when he is available for each. Connor expects to have more time in this upcoming sprint as all of his assigned projects in other classes have been completed this past week. He will continue to try to find an effective way of balancing all of his groups for future sprints. As his knowledge of the language and frameworks grow he will also expect to do less time studying the current code and more time implementing deliverable features.
+
 # Update of Burndown Chart
 ![image](https://github.com/user-attachments/assets/082b408f-5f47-4d87-8283-2461ecffe6be)
 
@@ -31,6 +37,8 @@ Our burndown chart is a bit jumpy; we added a lot of issues during the sprint as
 Ronan believes the communication has had its struggles but is back on track and set up for future success. Despite our all having busy schedules, we've managed to stay on top of our work and do our parts. We're hoping to have a team building meeting in the near future that should further strengthen our communication and cohesion.
 
 Stephen believes that the team is capable of greatness despite how the team did not feel cohesive or in synergy with one another until recently. The distribution of work needs to shift and become more equal. He would like to see more initiative from his group member moving forward and is deeply appreciative of all of their hard work put forth thus far.
+
+Connor believes the team can achieve all of their main deliverables to their sponsors as communication and teamwork has grown tremendously recently. He hopes that he can help balance some of the workload from his team members to help alleviate some of their stress in the upcoming sprints. 
 
 # Conclusion
 

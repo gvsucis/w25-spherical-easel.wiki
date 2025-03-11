@@ -22,7 +22,7 @@ With some rest and a reset, Ronan is confident that we are in a good position to
 
 # Update of Burndown Chart
 
-TODO ADD IMAGE DON'T FORGET
+![image](https://github.com/user-attachments/assets/e9654005-a88f-4e29-9800-0aa2ed760890)
 
 Our burndown chart didn't move much this sprint; between break, midterms, and the sprint presentation, we didn't spend as much time on the project overall and most of that time went into things we didn't have as tickets (partially since we don't ticket our reviews, which we maybe should).
 

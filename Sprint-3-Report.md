@@ -4,8 +4,6 @@ Prepared by: Connor Keenan, Ronan Kelley, Stephen Robinson
 
 We hoped to finish any outstanding items from the first two sprints this sprint as well as take some time to clean up and polish what features we had already added.
 
-For Ronan, the goal of this sprint was to plan the necessary changes to the database to support the file saving changes we have been asked to implement as well as generally study the code in the back end that deals with communicating with the database and the front end.
-
 For Ronan, the goal of this sprint was to finish up outstanding tasks from sprint 1 and 2 as well as get outstanding pull requests merged reviewed and merged.
 
 # Progress Reflection

@@ -5,3 +5,13 @@
 # Sprint 1
  - [Wednesday, January 29](https://docs.google.com/document/d/1H6XDxoi18lhBeV3S18wjT9H8Gt6pZAXp/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
  - [Wednesday, February 5](https://docs.google.com/document/d/1sGXbo5Y2f10WiskCGD20uQO_f4ylmQAM/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+
+# Sprint 2
+ - [Wednesday, February 12](https://docs.google.com/document/d/1sGXbo5Y2f10WiskCGD20uQO_f4ylmQAM/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+ - [Wednesday, February 19](https://docs.google.com/document/d/1_bBmKqm1qrFA6PYjM9xf2hTaxZWScWgy/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
+
+# Sprint 3
+ - [Wednesday, February 26](#)
+ - we did not meet Wednesday, March 5 due to the spring break recess.
+
+# Sprint 4

@@ -11,7 +11,7 @@
  - [Wednesday, February 19](https://docs.google.com/document/d/1_bBmKqm1qrFA6PYjM9xf2hTaxZWScWgy/edit?usp=sharing&ouid=106200319777371764296&rtpof=true&sd=true)
 
 # Sprint 3
- - Wednesday, February 26 (link needed)
+ - [Wednesday, February 26](https://drive.google.com/file/d/1Rmmnbo3g6IOK_fPkk89wUsYrYVckFsKU/view?usp=sharing)
  - we did not meet Wednesday, March 5 due to the spring break recess.
 
 # Sprint 4

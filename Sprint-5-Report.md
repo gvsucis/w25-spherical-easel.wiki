@@ -1,0 +1,28 @@
+Prepared by: Connor Keenan, Ronan Kelley, Stephen Robinson
+
+# Intended Progress
+For Connor the goal of this sprint was to finish the UI components and update the TreeViews based on what action the user was intending to use for front-end and connect them with the existing backend functions. 
+
+For Ronan the goal of this sprint was to finish the backend code and to make the side panel update to laod the contents of whatever folder was selected in the construction loader dialog.
+
+# Progress Reflection
+
+Connor feels that the progress the team made this sprint was the most progress the team has made yet. A lot of the intended features were finished and changes were made based on sponsor feedback. A lot of the outstanding tasks were completed from previous sprints. Overall Connor is happy with the amount of progress the team has made in the past few weeks.
+
+Ronan feels that the progress the team made this sprint was exceptional. We finished a significant chunk of the desired final features, and we have finished more tasks this sprint than any other by a significant margin. The current state of the project much further along than it was at the end of the last sprint. Ronan is happy with the progress we've made this sprint.
+
+# Problems Encountered
+
+For Ronan, there were no particularly severe problems this sprint; he finished his workload without incident and did not have trouble transitioning into the front-end as his primary focus.
+
+# Update of Burndown Chart
+
+TODO
+
+# Teamwork Reflection
+
+Ronan felt that the teamwork this sprint was good; we did our work in a largely asynchronous fashion and successfuly completed our goals, meeting occasionally to go over our progress and identify our next highest priorities.
+
+# Conclusion
+
+This was an exceptionally productive sprint that has seen a lot of work finished, and it's been nice to see everything come together like this at the end.

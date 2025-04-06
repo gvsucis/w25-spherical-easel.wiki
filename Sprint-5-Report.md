@@ -19,6 +19,7 @@ For Connor, there were no specific problems encountered this sprint with our tas
 
 # Update of Burndown Chart
 
+![image](https://github.com/user-attachments/assets/4b76b011-0c7e-438d-be42-2c9dc8f7dc03)
 TODO
 
 # Teamwork Reflection

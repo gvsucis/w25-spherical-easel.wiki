@@ -15,13 +15,17 @@ Ronan feels that the progress the team made this sprint was exceptional. We fini
 
 For Ronan, there were no particularly severe problems this sprint; he finished his workload without incident and did not have trouble transitioning into the front-end as his primary focus.
 
+For Connor, there were no specific problems encountered this sprint with our tasks laid out with clear instructions and plans made with a LucidChart; he felt that the workflow became a lot easier.
+
 # Update of Burndown Chart
 
 TODO
 
 # Teamwork Reflection
 
-Ronan felt that the teamwork this sprint was good; we did our work in a largely asynchronous fashion and successfuly completed our goals, meeting occasionally to go over our progress and identify our next highest priorities.
+Ronan felt that the teamwork this sprint was good; we did our work in a largely asynchronous fashion and successfully completed our goals, meeting occasionally to go over our progress and identify our next highest priorities.
+
+Connor felt that the teamwork this sprint was great; there was a lot of communication even asynchronously that helped us achieve our goals and finish our tasks
 
 # Conclusion
 

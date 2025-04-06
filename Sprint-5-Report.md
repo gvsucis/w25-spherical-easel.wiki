@@ -20,7 +20,7 @@ For Connor, there were no specific problems encountered this sprint with our tas
 # Update of Burndown Chart
 
 ![image](https://github.com/user-attachments/assets/4b76b011-0c7e-438d-be42-2c9dc8f7dc03)
-TODO
+As you can see, our burndown chart grew quite a bit during the sprint before shrinking a lot at the end of the sprint. We were much more aggressive about adding and updating tickets during the sprint, but some larger story point items that we've been carrying through a few sprints such as "Ensure all code is commented and is in adherence with industry standards" were untouched and will probably remain that way until we go through and clean up a bit in the next sprint. The final drop at the end was from a pruning of tickets we did at the end of the sprint to help clean things up a bit.
 
 # Teamwork Reflection
 

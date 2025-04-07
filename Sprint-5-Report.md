@@ -29,7 +29,7 @@ For Connor, there were no specific problems encountered this sprint with our tas
 As you can see, our burndown chart grew quite a bit during the sprint before shrinking a lot at the end of the sprint. We were much more aggressive about adding and updating tickets during the sprint, but some larger story point items that we've been carrying through a few sprints such as "Ensure all code is commented and is in adherence with industry standards" were untouched and will probably remain that way until we go through and clean up a bit in the next sprint. The final drop at the end was from a pruning of tickets we did at the end of the sprint to help clean things up a bit.
 
 # Teamwork Reflection
-Stephen felt that the teamwork this sprint was great; while the bulk of deliverables were met "asynchronously", he feels that the most significant work that was accomplished was largely due to scheduled pair programming session & check-ins. During these meetings we were able to problem solve, find measurable success as a team, and dynamically change our plans to succeed as new obstacles presented themselves. 
+Stephen felt that the teamwork this sprint was great; while the bulk of deliverables were met "asynchronously", he feels that the most significant work that was accomplished was largely due to scheduled pair programming sessions & check-ins. During these meetings we were able to problem solve, find measurable success as a team, and dynamically change our plans to succeed as new obstacles presented themselves. 
 
 Ronan felt that the teamwork this sprint was good; we did our work in a largely asynchronous fashion and successfully completed our goals, meeting occasionally to go over our progress and identify our next highest priorities.
 
